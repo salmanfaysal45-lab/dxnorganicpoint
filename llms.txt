@@ -1,0 +1,63 @@
+# DXN Organic Point
+
+> বাংলাদেশে অরিজিনাল DXN পণ্যের অনলাইন শপ। Mirsharai, Chattogram থেকে সারা দেশে Cash on Delivery (COD)। ৪২টি পণ্য: কফি ও পানীয়, স্কিনকেয়ার, পার্সোনাল কেয়ার, ওয়েলনেস।
+
+- Website: https://dxnorganicpoint.vercel.app
+- Shop: https://dxnorganicpoint.vercel.app/shop.html
+- WhatsApp/অর্ডার: +880 1737-455471 (https://wa.me/8801737455471)
+- Email: dxnorganicpoint@gmail.com
+- ঠিকানা: Mirsharai, Chattogram, Bangladesh
+- ডেলিভারি: সারা বাংলাদেশে COD; চার্জ অর্ডার নিশ্চিতের সময় জানানো হয়
+- সার্ভিস এলাকা: Mirsharai, Zorarganj, Muhuri Project, Chattogram, সারা বাংলাদেশ
+
+## পণ্য (দাম MRP, BDT)
+
+- [DXN Aloe V Hand &amp; Body Lotion](https://dxnorganicpoint.vercel.app/product/dxn-aloe-v-hand-body-lotion.html): ৳1,530
+- [DXN Aloe Vera Bathing Beauty Bar Family Pack](https://dxnorganicpoint.vercel.app/product/dxn-aloe-vera-bathing-beauty-bar-family-pack.html): ৳560
+- [DXN Aloe Vera Cleansing Gel](https://dxnorganicpoint.vercel.app/product/dxn-aloe-vera-cleansing-gel.html): ৳1,310
+- [DXN Aloe Vera Facial Scrub](https://dxnorganicpoint.vercel.app/product/dxn-aloe-vera-facial-scrub.html): ৳1,400
+- [DXN Apple Enzyme Drink](https://dxnorganicpoint.vercel.app/product/dxn-apple-enzyme-drink.html): ৳4,060
+- [DXN Apple Fermented Jam](https://dxnorganicpoint.vercel.app/product/dxn-apple-fermented-jam.html): ৳1,555
+- [DXN Apricot Facial Scrub](https://dxnorganicpoint.vercel.app/product/dxn-apricot-facial-scrub.html): ৳280
+- [DXN Black Coffee](https://dxnorganicpoint.vercel.app/product/dxn-black-coffee.html): ৳1,190
+- [DXN Body Scrub](https://dxnorganicpoint.vercel.app/product/dxn-body-scrub.html): ৳540
+- [DXN Cocozhi](https://dxnorganicpoint.vercel.app/product/dxn-cocozhi.html): ৳2,695
+- [DXN Cordyceps Coffee](https://dxnorganicpoint.vercel.app/product/dxn-cordyceps-coffee.html): ৳2,330
+- [DXN Cordyceps Powder 30g](https://dxnorganicpoint.vercel.app/product/dxn-cordyceps-powder-30g.html): ৳3,275
+- [DXN Eu Cafe](https://dxnorganicpoint.vercel.app/product/dxn-eu-cafe.html): ৳2,140
+- [DXN Ganozhi Shampoo](https://dxnorganicpoint.vercel.app/product/dxn-ganozhi-shampoo.html): ৳440
+- [DXN Ganozhi Soap](https://dxnorganicpoint.vercel.app/product/dxn-ganozhi-soap.html): ৳470
+- [DXN Ganozhi Toothpaste 150g](https://dxnorganicpoint.vercel.app/product/dxn-ganozhi-toothpaste-150g.html): ৳1,000
+- [DXN GL Powder 80g](https://dxnorganicpoint.vercel.app/product/dxn-gl-powder-80g.html): ৳3,060
+- [DXN Hair Oil](https://dxnorganicpoint.vercel.app/product/dxn-hair-oil.html): ৳710
+- [DXN Hair Pack](https://dxnorganicpoint.vercel.app/product/dxn-hair-pack.html): ৳290
+- [DXN Lemonzhi](https://dxnorganicpoint.vercel.app/product/dxn-lemonzhi.html): ৳895
+- [DXN Lina Yobite 30g](https://dxnorganicpoint.vercel.app/product/dxn-lina-yobite-30g.html): ৳840
+- [DXN Lingzhi Coffee 3 in 1](https://dxnorganicpoint.vercel.app/product/dxn-lingzhi-coffee-3-in-1.html): ৳2,460
+- [DXN Lion&#x27;s Mane Coffee](https://dxnorganicpoint.vercel.app/product/dxn-lions-mane-coffee.html): ৳2,840
+- [DXN Lion&#x27;s Mane Oocha](https://dxnorganicpoint.vercel.app/product/dxn-lions-mane-oocha.html): ৳2,810
+- [DXN Lion&#x27;s Mane Powder 30g](https://dxnorganicpoint.vercel.app/product/dxn-lions-mane-powder-30g.html): ৳1,680
+- [DXN Masala Tea](https://dxnorganicpoint.vercel.app/product/dxn-masala-tea.html): ৳300
+- [DXN Massage Oil](https://dxnorganicpoint.vercel.app/product/dxn-massage-oil.html): ৳1,410
+- [DXN Neem Bathing Beauty Bar Family Pack](https://dxnorganicpoint.vercel.app/product/dxn-neem-bathing-beauty-bar-family-pack.html): ৳560
+- [DXN Neem Face Wash](https://dxnorganicpoint.vercel.app/product/dxn-neem-face-wash.html): ৳230
+- [DXN Oocha Noodle](https://dxnorganicpoint.vercel.app/product/dxn-oocha-noodle.html): ৳1,225
+- [DXN Papaya Facial Scrub](https://dxnorganicpoint.vercel.app/product/dxn-papaya-facial-scrub.html): ৳280
+- [DXN Reishi Gano Tea](https://dxnorganicpoint.vercel.app/product/dxn-reishi-gano-tea.html): ৳545
+- [DXN RG Powder 50g](https://dxnorganicpoint.vercel.app/product/dxn-rg-powder-50g.html): ৳4,145
+- [DXN Skin Lotion 100ml](https://dxnorganicpoint.vercel.app/product/dxn-skin-lotion-100ml.html): ৳295
+- [DXN Spirudle](https://dxnorganicpoint.vercel.app/product/dxn-spirudle.html): ৳1,225
+- [DXN Spirulina Cereal](https://dxnorganicpoint.vercel.app/product/dxn-spirulina-cereal.html): ৳3,180
+- [DXN Talcum Powder](https://dxnorganicpoint.vercel.app/product/dxn-talcum-powder.html): ৳1,430
+- [DXN Tea Tree Cream](https://dxnorganicpoint.vercel.app/product/dxn-tea-tree-cream.html): ৳1,050
+- [DXN Vita Cafe](https://dxnorganicpoint.vercel.app/product/dxn-vita-cafe.html): ৳2,460
+- [DXN White Coffee Zino](https://dxnorganicpoint.vercel.app/product/dxn-white-coffee-zino.html): ৳2,550
+- [DXN Zhi Mocha](https://dxnorganicpoint.vercel.app/product/dxn-zhi-mocha.html): ৳1,510
+- [DXN Zhi Yobite 30g](https://dxnorganicpoint.vercel.app/product/dxn-zhi-yobite-30g.html): ৳840
+
+## পেজ
+- [FAQ](https://dxnorganicpoint.vercel.app/faq.html)
+- [Mirsharai](https://dxnorganicpoint.vercel.app/dxn-mirsharai.html)
+- [Zorarganj](https://dxnorganicpoint.vercel.app/dxn-zorarganj.html)
+- [Muhuri Project](https://dxnorganicpoint.vercel.app/dxn-muhuri-project.html)
+- [Chattogram](https://dxnorganicpoint.vercel.app/dxn-chattogram.html)
