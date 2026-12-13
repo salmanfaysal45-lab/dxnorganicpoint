@@ -287,4 +287,29 @@ footer.site a{color:#dcebe2}
 <div class="copy">Copyright © 2026 DXN Organic Point</div>
 </div></footer>
 <a class="wa-float" href="https://wa.me/8801737455471" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
-<script>document.addEventListener('mousemove',e=>{document.querySelectorAll('img').forEach(i=>{const r=i.getBoundingClientRect(),dx=(e.clientX-r.left-r.width/2)/r.width,dy=(e.clientY-r.top-r.height/2)/r.height;if(Math.abs(dx)<1&&Math.abs(dy)<1)i.style.transform=`scale(1.08) translate(${dx*8}px,${dy*8}px)`;else i.style.transform=''})})</script></body></html>
+<!-- DXN mirror mouse-follow fix (prepared 2026-12-13 evening, not yet published)
+     Problem in live index.html:
+     1) img{transition:transform .4s} makes every mousemove lag behind the cursor,
+        so the product barely appears to move.
+     2) div:hover>img does not match product/category images (they are a>img),
+        so the hover zoom never applies to them.
+     3) The mousemove handler loops over ALL images on every move.
+     Fix: bind per-card, no transition while moving, transform on the card image only. -->
+<style>
+.card,.cat-tile,.bigcard{perspective:700px}
+.card img,.cat-tile img,.bigcard img{transition:transform .35s ease;will-change:transform}
+.card:hover img,.cat-tile:hover img,.bigcard:hover img{transition:transform .08s linear}
+</style>
+<script>
+document.querySelectorAll('.card,.cat-tile,.bigcard').forEach(function(card){
+  var img=card.querySelector('img'); if(!img) return;
+  card.addEventListener('mousemove',function(e){
+    var r=card.getBoundingClientRect();
+    var dx=(e.clientX-r.left)/r.width-0.5;
+    var dy=(e.clientY-r.top)/r.height-0.5;
+    img.style.transform='scale(1.12) translate('+(dx*14)+'px,'+(dy*14)+'px) rotateX('+(-dy*6)+'deg) rotateY('+(dx*6)+'deg)';
+  });
+  card.addEventListener('mouseleave',function(){ img.style.transform=''; });
+});
+</script>
+</body></html>
